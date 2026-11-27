@@ -1,0 +1,26 @@
+# ComfyUI Registry ignore rules (syntax like .gitignore)
+.git/
+.github/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+tests/
+test/
+docs/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.gguf
+.DS_Store
+Thumbs.db

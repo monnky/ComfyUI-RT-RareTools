@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-rt-raretools"
+description = "ComfyUI custom nodes for Minimax H3, LTX, FLUX, other models."
+version = "1.0.0"
+license = {file = "LICENSE.txt"}
+dependencies = ["imageio", "imageio-ffmpeg", "json-repair"]
+
+[project.urls]
+Repository = "https://github.com/monnky/ComfyUI-RT-RareTools"
+
+[tool.comfy]
+PublisherId = "monnky"
+DisplayName = "ComfyUI-RT-RareTools"
